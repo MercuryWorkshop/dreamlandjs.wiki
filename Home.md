@@ -2,7 +2,7 @@
 
 Chances are, you might not. How we should render and update HTML on a website is a holy-war level question with countless solutions, [some good](https://svelte.dev/), [some bad](https://htmx.org/). We don't have a filled-out ecosystem, and might not prove to scale well. But if you agree with the following, dreamland.js might just be the best framework to write your next web project in.
 
-### Design Philosiphy
+### Design Philosophy
 - You should be able to use as little or as much of the framework as you want to
 - You should not have to subscribe to any specific build tool
 - Abstractions must be optional. Everything should be an HTML element at the end of the day, with normal HTML behavior
